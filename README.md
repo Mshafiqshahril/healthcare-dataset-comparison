@@ -24,6 +24,16 @@ The CSV files are not included in this repository. Download them from the links 
 5. Data quality checks: missing values, cardinality and outliers (1.5 x IQR rule)
 6. Side-by-side quality comparison and conclusion
 
+## My contribution
+
+I (Shafiq Shahril) worked on part 6, the data quality comparison and conclusion:
+
+- A table comparing both datasets on records, features, missing values, BMI outliers and unique BMI values
+- Charts of missing values by feature in Dataset A and BMI outliers in both datasets
+- The conclusion on which dataset has better quality, and what each one is suited for
+
+The code is in the "Data Quality Assessment" section at the end of `healthcare_dataset_comparison.py`. The other parts were done by my group members.
+
 ## Main findings
 
 **Data quality**
