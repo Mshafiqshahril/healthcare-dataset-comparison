@@ -1,0 +1,11 @@
+# Datasets: download them from Kaggle (links in README)
+*.csv
+
+# Python
+__pycache__/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Secrets
+.env
